@@ -1,0 +1,12 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+ultralytics
+timm
+mediapipe
+opencv-python
+numpy
+pandas
+matplotlib
+scipy
+scikit-learn
